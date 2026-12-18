@@ -45,4 +45,5 @@ def check(ticker, is_crypto):
 
 hits = [m for s in STOCKS if (m := check(s, False))] + [m for c in CRYPTOS if (m := check(c, True))]
 msg = "\n".join(hits) if hits else "Scan active: 0 exact 2H matches right now."
-requests.post(f"https://ntfy.sh{NTFY_TOPIC}", data=msg.encode("utf-8"), headers={"Title": "2H Scanner Update"})
+requests.post("https://ntfy.sh" + NTFY_TOPIC.strip(), data=msg.encode("utf-8"), headers={"Title": "2H Scanner Update"})
+
