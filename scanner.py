@@ -1,6 +1,6 @@
 import requests, yfinance as yf, pandas as pd
 
-NTFY_TOPIC = ohio-2hr-scanner-9921
+NTFY_TOPIC = "ohio-2hr-scanner-9921"
 
 STOCKS = [
     "AAPL", "MSFT", "NVDA", "AMZN", "META", "GOOGL", "TSLA", "AVGO", "LLY", "JPM",
